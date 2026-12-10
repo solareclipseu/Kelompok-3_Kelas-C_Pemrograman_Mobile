@@ -1,3 +1,5 @@
+> **Note:** This repository is hosted here for university grading evaluation while the primary account (`@aetheramizu`) undergoes visibility restoration with GitHub Support (`#5114394`).
+
 # Pemrograman-Mobile-3C
 
 Repository ini dibuat untuk project tugas mata kuliah **Pemrograman Mobile**.
